@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Local output / scratch
+output/
+/output/
+*.tmp
+.DS_Store
+
+# Virtual environments
+.venv/
+venv/
+env/
